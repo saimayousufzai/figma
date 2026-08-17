@@ -1,220 +1,137 @@
+
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    font-family: Arial, sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 body {
-    background-color: #f6f3f3;
-    padding: 40px 20px;
+    background-color: #ffffff;
+    padding: 60px 20px;
+    color: #333333;
 }
 
-.header-section {
-    text-align: center;
-    margin-bottom: 50px;
+.courses-container {
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
-.header-section h1 {
-    font-size: 32px;
-    font-weight: bold;
-    color: #000000;
-    line-height: 1.3;
-    margin-bottom: 15px;
-}
-
-.header-section .subtitle {
-    font-size: 14px;
-    color: #8a8a8a;
+.courses-header {
     margin-bottom: 40px;
 }
 
-.search-bar-container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    max-width: 1100px;
-    margin: 0 auto;
-    width: 100%;
-    padding: 0 10px;
+.courses-header h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #111111;
+    margin-bottom: 8px;
 }
 
-.search-input {
-    background-color: #ffffff;
-    border: 1px solid #cccccc;
-    border-radius: 8px;
-    padding: 12px 20px;
-    width: 250px;
-    font-size: 14px;
-    outline: none;
+.courses-header .purple-text {
+    color: #5d3ebe; 
 }
 
-.explore-btn {
-    background-color: #8b2ca0;
-    color: #ffffff;
-    border: none;
-    border-radius: 8px;
-    padding: 12px 24px;
-    font-size: 14px;
-    font-weight: bold;
-    cursor: pointer;
+.courses-header p {
+    font-size: 16px;
+    color: #666666;
 }
 
-
-.mentors-grid {
+.courses-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 25px;
-    max-width: 1100px;
-    margin: 0 auto;
+    gap: 24px;
 }
 
-
-.mentor-card {
+.course-card {
     background-color: #ffffff;
-    border-radius: 16px;
+    border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
-    border: 1px solid #eaeaea;
+    border: 1px solid #e2e8f0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.image-container {
-    position: relative;
+.course-card:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+
+.image-box {
     width: 100%;
-    height: 220px;
-    background-color: #e5e5e5;
+    height: 180px;
+    background-color: #f7fafc;
 }
 
-.image-container img {
+.image-box img {
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
 
-.badge.new-mentor {
-    position: absolute;
-    bottom: 12px;
-    left: 12px;
-    background-color: #28a745;
-    color: #ffffff;
-    font-size: 11px;
-    font-weight: bold;
-    padding: 4px 10px;
-    border-radius: 6px;
-
-}
-
-
-.card-content {
+.card-info {
     padding: 20px;
 }
 
-.mentor-name {
+.card-info h3 {
     font-size: 16px;
-    font-weight: bold;
-    color: #111111;
-    margin-bottom: 4px;
-}
-
-.mentor-role {
-    font-size: 13px;
-    color: #666666;
+    font-weight: 600;
+    color: #1a202c;
     margin-bottom: 12px;
+    white-space: nowrap;
+  
+    
 }
 
-.mentor-meta {
+
+.meta-info {
     display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    font-size: 11px;
-    color: #999999;
-    border-bottom: 1px solid #f0f0f0;
-    padding-bottom: 15px;
-    margin-bottom: 15px;
-}
-
-.mentor-meta .rating {
-    color: #f39c12;
-    margin-left: auto;
-}
-
-
-.card-footer {
-    display: flex;
-    justify-content: space-between;
     align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: #718096;
+    margin-bottom: 20px;
 }
 
-.card-footer .price {
-    font-size: 11px;
-    color: #777777;
+.meta-info .star {
+    color: #ecc94b; 
 }
 
-.card-footer .price span {
-    display: block;
+.meta-info .dot {
+    color: #cbd5e0;
+}
+
+
+.enroll-link {
+    display: inline-block;
+    color: #5d3ebe;
     font-size: 14px;
-    font-weight: bold;
-    color: #111111;
-    margin-top: 2px;
+    font-weight: 600;
+  
 }
 
-.btn-trial {
-    background-color: transparent;
-    color: #7f00ff;
-    border: 1.5px solid #7f00ff;
-    padding: 8px 14px;
-    border-radius: 8px;
-    font-size: 12px;
-    font-weight: bold;
-    cursor: pointer;
-}
 
-.btn-session {
-    background-color: transparent;
-    color: #555555;
-    border: 1px solid #cccccc;
-    padding: 8px 14px;
-    border-radius: 8px;
-    font-size: 12px;
-    cursor: pointer;
-}
 
-@media (max-width: 992px) {
-    .mentors-grid {
-        grid-template-columns: repeat(2, 1fr);
+
+@media (max-width: 1024px) {
+    .courses-grid {
+        grid-template-columns: repeat(2, 1fr); 
         gap: 20px;
     }
-    .search-bar-container {
-        max-width: 100%;
-    }
 }
 
 
-@media (max-width: 576px) {
+@media (max-width: 600px) {
     body {
-        padding: 20px 10px;
-    }
-    
-    .header-section h1 {
-        font-size: 24px;
-    }
-    
-    .search-bar-container {
-        flex-direction: column; 
-        gap: 15px;
-    }
-    
-    .search-input {
-        width: 100%; 
-    }
-    
-    .explore-btn {
-        width: 100%; 
+        padding: 40px 15px;
     }
 
-    .mentors-grid {
+    .courses-header h2 {
+        font-size: 26px;
+    }
+
+    .courses-grid {
         grid-template-columns: 1fr; 
-        gap: 15px;
+        gap: 16px;
     }
 }
